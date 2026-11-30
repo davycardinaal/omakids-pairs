@@ -325,4 +325,4 @@ private:
 };
 
 QTEST_MAIN(PairsTests)
-#include "omakids-pairs_tests.moc"
+#include "pairs-game_tests.moc"
