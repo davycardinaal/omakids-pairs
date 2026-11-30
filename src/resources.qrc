@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="Main.qml">Main.qml</file>
+        <file alias="StartScreen.qml">StartScreen.qml</file>
+        <file alias="BoardScreen.qml">BoardScreen.qml</file>
+        <file alias="Card.qml">Card.qml</file>
+        <file alias="ChoiceTile.qml">ChoiceTile.qml</file>
+        <file alias="BigButton.qml">BigButton.qml</file>
+        <file alias="i18n/nl.json">i18n/nl.json</file>
+    </qresource>
+</RCC>
