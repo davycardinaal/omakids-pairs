@@ -1,4 +1,4 @@
-# Pairs for Omarchy
+# Omarchy Pairs Game
 
 Pairs, the memory game, for young children who cannot read yet. Turn two cards over: a pair stays open and scores a star, two different pictures turn back. Play alone, or against a robot that remembers what it has seen.
 
@@ -9,12 +9,12 @@ It is made for little hands and no reading: big rounded cards with animal pictur
 ## Install
 
 ```bash
-git clone https://github.com/davycardinaal/omakids-pairs
-cd omakids-pairs
+git clone https://github.com/davycardinaal/omarchy-pairs-game
+cd omarchy-pairs-game
 bin/install
 ```
 
-This builds the Arch package in `pkgbuild/` with `makepkg -fsi` and installs the binary, the launcher entry and the icon, so **Pairs** shows up in the Omarchy app launcher (Super + Space). Remove it with `sudo pacman -R omakids-pairs`.
+This builds the Arch package in `pkgbuild/` with `makepkg -fsi` and installs the binary, the launcher entry and the icon, so **Pairs** shows up in the Omarchy app launcher (Super + Space). Remove it with `sudo pacman -R pairs-game`.
 
 It needs Qt 6 (base, declarative, wayland), `qmake6`, `make` and a C++ compiler, and the Noto Color Emoji font for the pictures (`noto-fonts-emoji`). Omarchy ships all of them.
 
@@ -60,12 +60,12 @@ The cards, the markers and the stars take their colors from the active Omarchy t
 ## Build and run
 
 ```bash
-bin/build                  # build/omakids-pairs
-build/omakids-pairs
+bin/build                  # build/pairs-game
+build/pairs-game
 bin/test                   # the rules, the robot, the theme and the translations
 ```
 
-`OMAKIDS_PAIRS_SEED=<number>` deals the same cards every run, for scripted checks.
+`PAIRS_GAME_SEED=<number>` deals the same cards every run, for scripted checks.
 
 ## How it is built
 

@@ -1,4 +1,4 @@
-pkgname=omakids-pairs
+pkgname=pairs-game
 pkgver=0.1.0
 pkgrel=1
 pkgdesc='Pairs, the card-matching game for children, in the Omarchy theme'
@@ -16,8 +16,8 @@ build() {
 
 package() {
   cd "$startdir/.."
-  install -Dm755 build/omakids-pairs "$pkgdir/usr/bin/omakids-pairs"
+  install -Dm755 build/pairs-game "$pkgdir/usr/bin/pairs-game"
   install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
-  install -Dm644 "$startdir/omakids-pairs.svg" "$pkgdir/usr/share/icons/hicolor/scalable/apps/omakids-pairs.svg"
-  install -Dm644 "$startdir/omakids-pairs.desktop" "$pkgdir/usr/share/applications/omakids-pairs.desktop"
+  install -Dm644 "$startdir/pairs-game.svg" "$pkgdir/usr/share/icons/hicolor/scalable/apps/pairs-game.svg"
+  install -Dm644 "$startdir/pairs-game.desktop" "$pkgdir/usr/share/applications/pairs-game.desktop"
 }

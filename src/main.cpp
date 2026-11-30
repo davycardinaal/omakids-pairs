@@ -1,4 +1,4 @@
-// omakids-pairs — the Pairs card game for children, in the Omarchy theme.
+// pairs-game — the Pairs card game for children, in the Omarchy theme.
 
 #include <QGuiApplication>
 #include <QIcon>
@@ -14,13 +14,13 @@
 
 int main(int argc, char *argv[]) {
     QGuiApplication app(argc, argv);
-    app.setApplicationName("omakids-pairs");
+    app.setApplicationName("pairs-game");
     app.setApplicationVersion("0.1.0");
 
-    // Matches the window to omakids-pairs.desktop, so the compositor (Wayland
+    // Matches the window to pairs-game.desktop, so the compositor (Wayland
     // app_id) and the launcher pick up the installed icon.
-    app.setDesktopFileName("omakids-pairs");
-    app.setWindowIcon(QIcon::fromTheme("omakids-pairs"));
+    app.setDesktopFileName("pairs-game");
+    app.setWindowIcon(QIcon::fromTheme("pairs-game"));
 
     QQuickStyle::setStyle("Material");
 
@@ -30,8 +30,8 @@ int main(int argc, char *argv[]) {
     app.installTranslator(&translator);
 
     Theme theme;
-    // OMAKIDS_PAIRS_SEED deals the same cards every run, for scripted checks.
-    Game game(qEnvironmentVariableIsSet("OMAKIDS_PAIRS_SEED") ? quint32(qEnvironmentVariableIntValue("OMAKIDS_PAIRS_SEED"))
+    // PAIRS_GAME_SEED deals the same cards every run, for scripted checks.
+    Game game(qEnvironmentVariableIsSet("PAIRS_GAME_SEED") ? quint32(qEnvironmentVariableIntValue("PAIRS_GAME_SEED"))
                                                                : QRandomGenerator::global()->generate());
 
     QQmlApplicationEngine engine;
